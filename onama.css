@@ -1,0 +1,33 @@
+.navigacija{
+	 display: flex;
+    justify-content: space-around;
+	background-color: lightblue;
+	margin: 20px;
+	height:200;
+	padding:15px;
+	border: solid purple;
+	border-radius: 15px;
+	font-size:20px;
+}
+body{
+background-color:lightblue;
+}
+h1{
+display:flex;
+color:#61175F;
+text-shadow: 2px 2px 5px green;
+justify-content: center;
+}
+p{
+display:flex;
+color:#61175F;
+justify-content: center;
+font-size: 20px;
+}
+.autorska1{
+	display:flex;
+	background-color:lightblue;
+	border-style: solid;
+border-color: purple;
+}
+

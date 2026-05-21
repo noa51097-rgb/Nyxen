@@ -1,0 +1,69 @@
+body{
+	background-color:lightblue;
+}
+
+.naslov {
+display:flex;
+text-align:center;
+align-items: center;
+color:#61175F;
+block-size: auto;
+text-shadow: 2px 2px 5px green;
+justify-content: center;
+font-size: 25px;
+border-style: double;
+width:300px;
+}
+.navigacija{
+	 display: flex;
+    justify-content: space-around;
+	background-color: lightblue;
+	margin: 20px;
+	height:200;
+	padding:1px;
+	border: solid purple;
+	border-radius: 15px;
+	font-size:20px;
+}
+.navigacija>div{
+	margin:10px;
+	padding:20px;
+}
+.opca_info{
+display:flex;
+width:45%;
+text-align: left;
+font-size: 20px;
+color:#61175F;
+justify-content: center;
+font-size: 22px;
+border-style: solid;
+border-color: purple;
+}
+.slika1{
+position:absolute;
+right:100px;
+top:300px;
+}
+.slike2{
+display:flex;
+position:relative;
+left:130px;
+top:10px;
+}
+.slike3{
+position:absolute;
+right:300px;
+bottom:0px;
+}
+.anketa{
+	font-size:20px;
+	text-align:center;
+}
+.autorska{
+	display:flex;
+	background-color:lightblue;
+	border-style: solid;
+border-color: purple;
+}
+

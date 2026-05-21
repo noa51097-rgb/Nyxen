@@ -1,0 +1,28 @@
+h1{
+    color:#61175F;
+text-shadow: 2px 2px 5px green;
+}
+h3{
+    color:#61175F;
+text-shadow: 2px 2px 5px green;
+}
+p{
+    color:#61175F;
+}
+.autorska{
+	display:flex;
+	background-color:lightblue;
+	border-style: solid;
+border-color: purple;
+}
+.navigacija{
+	 display: flex;
+    justify-content: space-around;
+	background-color: lightblue;
+	margin: 20px;
+	height:200;
+	padding:15px;
+	border: solid purple;
+	border-radius: 15px;
+	font-size:20px;
+}
